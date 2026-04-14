@@ -2,4 +2,8 @@ I am ingesting real time data.
 
 new data ingested.
 
+<<<<<<< HEAD something
 I will also make sense
+=======
+I ingested real time data
+>>>>>>> feature_yogesh_2
