@@ -11,3 +11,4 @@ wheels/
 .env
 
 api_secrets.txt
+bronze/
